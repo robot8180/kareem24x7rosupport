@@ -7,7 +7,7 @@ import { BUSINESS_DETAILS, BANGALORE_LOCALITIES } from '@/src/data/content';
 
 export const Footer: React.FC = () => {
   return (
-    <footer className="bg-[#0a2540] text-blue-100 pt-14 pb-24 md:pb-16 border-t border-white/10 transition-colors">
+    <footer className="bg-[#0a2540] text-blue-100 pt-14 border-t border-white/10 transition-colors">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
           
@@ -148,17 +148,41 @@ export const Footer: React.FC = () => {
           </p>
           <div className="flex flex-wrap items-center justify-center gap-2 sm:gap-3 text-xs text-slate-300">
             <div className="inline-flex items-center gap-1.5 bg-white/5 border border-white/10 px-3 py-1.5 rounded-lg">
-              <span className="text-slate-400">Govt GSTIN:</span>
-              <span className="text-amber-300 font-mono font-bold tracking-wider">{BUSINESS_DETAILS.gstin}</span>
+              <span className="text-slate-400">MSME Udyam:</span>
+              <span className="text-amber-300 font-mono font-bold tracking-wider">{BUSINESS_DETAILS.udyamNumber}</span>
               <span className="text-slate-300 font-medium">({BUSINESS_DETAILS.tradeName})</span>
             </div>
             <div className="inline-flex items-center gap-1.5 bg-white/5 border border-white/10 px-3 py-1.5 rounded-lg text-slate-300">
-              <span className="text-slate-400">Principal Office:</span>
-              <span>Yalanchenahalli, Kanakapura Road, Bengaluru - 560062</span>
+              <span className="text-slate-400">Registered Service Center:</span>
+              <span>Bangalore, Karnataka</span>
             </div>
           </div>
         </div>
 
+      </div>
+
+      {/* Dedicated Bottom Footer Bar: Copyright & WebKraft Media Credit */}
+      <div className="mt-8 pt-5 pb-28 sm:pb-24 border-t border-white/10 bg-[#06182a]/70">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="flex flex-col sm:flex-row items-center justify-center gap-1.5 sm:gap-3 text-[12px] sm:text-[13px] text-slate-300 text-center leading-normal">
+            <span>
+              © 2026 {BUSINESS_DETAILS.name}. All rights reserved.
+            </span>
+            <span className="hidden sm:inline text-slate-500">|</span>
+            <span className="block sm:inline">
+              Designed &amp; Developed by{' '}
+              <a
+                href="https://webkraftmedia.com"
+                target="_blank"
+                rel="noopener"
+                title="WebKraft Media – Web Development &amp; Google Ads Agency"
+                className="text-slate-200 hover:text-white underline-offset-2 hover:underline transition-colors font-medium"
+              >
+                WebKraft Media
+              </a>
+            </span>
+          </div>
+        </div>
       </div>
     </footer>
   );

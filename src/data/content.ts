@@ -2,12 +2,10 @@ import { BrandInfo, FAQItem, ServiceItem, Testimonial } from '../types';
 
 export const BUSINESS_DETAILS = {
   name: '24x7 RO Support',
-  fullName: '24x7 RO Support (Chinna Enterprises)',
-  legalName: 'RAHAMATULLA SHEIK EKRAM',
-  tradeName: 'CHINNA ENTERPRISES',
-  constitution: 'Proprietorship',
-  gstin: '29ILVPS3341J1Z4',
-  gstNumber: '29ILVPS3341J1Z4',
+  fullName: '24x7 RO Support (Aqua Fix)',
+  legalName: 'AQUA FIX',
+  tradeName: 'AQUA FIX',
+  udyamNumber: 'UDYAM-UP-23-0043161',
   logoUrl: 'https://i.ibb.co/k6cRgnyt/IMG-20260805-WA0010.jpg',
   phone: '08095855473',
   formattedPhone: '080958 55473',
@@ -23,8 +21,7 @@ export const BUSINESS_DETAILS = {
   workingHours: '8:00 AM - 9:00 PM (All 7 Days)',
   email: 'Rocarebangalorero@gmail.com',
   formSubmitEmail: 'Rocarebangalorero@gmail.com',
-  gstRegistrationDate: '29/07/2024',
-  disclaimer: 'Disclaimer: 24x7 RO Support (Chinna Enterprises) is an independent multi-brand water purifier service center in Bangalore. We provide repair, maintenance, and genuine filter replacement services. Brand names and logos are used strictly for identification and compatibility purposes.',
+  disclaimer: 'Disclaimer: 24x7 RO Support (Aqua Fix) is an independent multi-brand water purifier service center in Bangalore. We provide repair, maintenance, and genuine filter replacement services. Brand names and logos are used strictly for identification and compatibility purposes.',
 };
 
 export const SERVICES_LIST: ServiceItem[] = [
