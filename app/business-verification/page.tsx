@@ -45,13 +45,13 @@ export default function BusinessVerificationPage() {
             <div className="bg-sky-50/70 border border-sky-200/80 rounded-2xl p-5 sm:p-6 space-y-3">
               <h2 className="text-base font-bold text-sky-950 flex items-center gap-2">
                 <Building2 className="w-5 h-5 text-sky-600 shrink-0" />
-                1. Relationship Between AQUA FIX and 24x7 RO Support
+                1. Official Entity Operations: AQUA FIX
               </h2>
               <p className="text-xs sm:text-sm text-slate-700 leading-relaxed">
-                <strong>24x7 RO Support</strong> (website: <a href="https://www.24x7rosupport.co.in" target="_blank" rel="noopener" className="font-mono text-sky-700 font-bold underline">https://www.24x7rosupport.co.in</a>) is the commercial consumer-facing trade brand and digital platform <strong>wholly owned, managed, and operated by AQUA FIX</strong>.
+                <strong>AQUA FIX</strong> (website: <a href="https://www.aquafix.in" target="_blank" rel="noopener" className="font-mono text-sky-700 font-bold underline">https://www.aquafix.in</a>) is the commercial consumer-facing brand and digital service platform <strong>registered under Udyam MSME: {BUSINESS_DETAILS.udyamNumber}</strong>.
               </p>
               <p className="text-xs sm:text-sm text-slate-700 leading-relaxed">
-                &ldquo;24x7 RO Support&rdquo; is NOT an external client, third-party contractor, or separate corporate entity. It is the direct operating trade name under which <strong>AQUA FIX</strong> provides doorstep water purifier repair, maintenance, and genuine filter replacement services across Bangalore, Karnataka.
+                <strong>AQUA FIX</strong> provides direct doorstep water purifier repair, maintenance, and genuine filter replacement services across Bangalore, Karnataka.
               </p>
             </div>
 
@@ -110,7 +110,7 @@ export default function BusinessVerificationPage() {
                 3. Nature of Business &amp; Services Provided
               </h2>
               <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                AQUA FIX operates a dedicated team of verified doorstep service technicians in Bengaluru Urban, Karnataka. Through the brand platform 24x7 RO Support, we provide:
+                AQUA FIX operates a dedicated team of verified doorstep service technicians in Bengaluru Urban, Karnataka. We provide:
               </p>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 pt-1">
                 <div className="flex items-start gap-2 bg-slate-50 p-3 rounded-xl border border-slate-100">
@@ -146,7 +146,7 @@ export default function BusinessVerificationPage() {
                   &ldquo;I hereby solemnly affirm and declare that I am the sole proprietor / authorized representative of the enterprise <strong>AQUA FIX</strong>, registered under Udyam Registration Number <strong>{BUSINESS_DETAILS.udyamNumber}</strong> with the Ministry of MSME, Government of India.
                 </p>
                 <p>
-                  I further declare that the website <strong>https://www.24x7rosupport.co.in</strong> and the trade brand name <strong>24x7 RO Support</strong> are directly owned, operated, and funded exclusively by <strong>AQUA FIX</strong>.
+                  I further declare that the website and brand <strong>AQUA FIX</strong> are directly owned, operated, and funded exclusively by <strong>AQUA FIX</strong>.
                 </p>
                 <p>
                   AQUA FIX does NOT advertise on behalf of any external client or third party. The Google Ads account (Customer ID: 7716386895) is our direct in-house advertising account to promote our own doorstep RO service operations in Bangalore, India.&rdquo;

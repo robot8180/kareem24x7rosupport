@@ -1,8 +1,8 @@
 import { BrandInfo, FAQItem, ServiceItem, Testimonial } from '../types';
 
 export const BUSINESS_DETAILS = {
-  name: '24x7 RO Support',
-  fullName: '24x7 RO Support (Aqua Fix)',
+  name: 'AQUA FIX',
+  fullName: 'AQUA FIX',
   legalName: 'AQUA FIX',
   tradeName: 'AQUA FIX',
   udyamNumber: 'UDYAM-UP-23-0043161',
@@ -22,6 +22,7 @@ export const BUSINESS_DETAILS = {
   email: 'Rocarebangalorero@gmail.com',
   formSubmitEmail: 'Rocarebangalorero@gmail.com',
   disclaimer: 'Disclaimer: AQUA FIX is an independent multi-brand water purifier service center in Bangalore. We provide repair, maintenance, and genuine filter replacement services. Brand names and logos are used strictly for identification and compatibility purposes.',
+  websiteDomain: 'www.aquafix.in',
 };
 
 export const SERVICES_LIST: ServiceItem[] = [
@@ -708,7 +709,7 @@ export const HOMEPAGE_TESTIMONIALS: Testimonial[] = [
     locality: 'Whitefield, Near Hope Farm',
     rating: 5,
     brandServiced: 'Pureit Copper+ Eco RO',
-    comment: 'The Germkill Kit (GKK) change alarm started beeping insistently. Instead of waiting days for service, 24x7 RO Support dispatched a technician the very same afternoon. He unboxed an original sealed Pureit cartridge, reset the micro-controller sensor, and sanitized the storage tank thoroughly. Courteous, prompt, and highly knowledgeable.',
+    comment: 'The Germkill Kit (GKK) change alarm started beeping insistently. Instead of waiting days for service, AQUA FIX dispatched a technician the very same afternoon. He unboxed an original sealed Pureit cartridge, reset the micro-controller sensor, and sanitized the storage tank thoroughly. Courteous, prompt, and highly knowledgeable.',
     date: '1 week ago',
   },
   {
@@ -771,7 +772,7 @@ export const HOMEPAGE_TESTIMONIALS: Testimonial[] = [
     locality: 'Malleshwaram, 8th Cross',
     rating: 5,
     brandServiced: 'Eureka Forbes Aquasure',
-    comment: 'Living in an independent home with aged Kaveri water pipelines, our sediment pre-filter fills with red mud every few months. 24x7 RO Support set us up on a convenient schedule. Prompt service, zero follow-up hassle, and technicians always wear clean shoe covers inside the house.',
+    comment: 'Living in an independent home with aged Kaveri water pipelines, our sediment pre-filter fills with red mud every few months. AQUA FIX set us up on a convenient schedule. Prompt service, zero follow-up hassle, and technicians always wear clean shoe covers inside the house.',
     date: '1 month ago',
   },
   {

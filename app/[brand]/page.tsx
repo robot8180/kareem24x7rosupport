@@ -619,7 +619,7 @@ export default async function BrandPage({ params }: PageProps) {
                   Government of India MSME Registered Enterprise
                 </span>
                 <h3 className="text-2xl sm:text-3xl font-black text-white">
-                  AQUA FIX — Operating Entity of 24x7 RO Support
+                  AQUA FIX — MSME Registered Water Purifier Service
                 </h3>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs sm:text-sm text-white/90 max-w-2xl">
                   <div>
@@ -631,8 +631,8 @@ export default async function BrandPage({ params }: PageProps) {
                     <span className="font-mono font-bold text-amber-300">{BUSINESS_DETAILS.udyamNumber}</span>
                   </div>
                   <div>
-                    <span className="text-white/70">Brand &amp; Domain:</span>{' '}
-                    <span className="font-semibold text-white">{BUSINESS_DETAILS.name} ({BUSINESS_DETAILS.websiteDomain})</span>
+                    <span className="text-white/70">Brand Name:</span>{' '}
+                    <span className="font-semibold text-white">{BUSINESS_DETAILS.name}</span>
                   </div>
                   <div>
                     <span className="text-white/70">Authority:</span>{' '}
@@ -651,10 +651,10 @@ export default async function BrandPage({ params }: PageProps) {
                 <div className="bg-black/25 rounded-xl p-3.5 border border-white/15 text-xs text-white/95 max-w-2xl text-left mt-3">
                   <p className="font-bold text-amber-300 mb-1 flex items-center gap-1.5">
                     <ShieldCheck className="w-4 h-4 text-amber-300 shrink-0" />
-                    Business Relationship &amp; Ownership Declaration:
+                    Government Registration &amp; Service Guarantee:
                   </p>
                   <p className="leading-relaxed">
-                    <strong>24x7 RO Support</strong> (website: <span className="font-mono text-sky-200">{BUSINESS_DETAILS.websiteDomain}</span>) is the commercial brand and doorstep service platform wholly owned, operated, and managed by <strong>AQUA FIX</strong> under Government of India Udyam Registration Number: <span className="font-mono font-bold text-amber-300">{BUSINESS_DETAILS.udyamNumber}</span>. All customer bookings, technician dispatch, invoicing, and service operations are executed directly by AQUA FIX.
+                    <strong>AQUA FIX</strong> is officially registered with the Ministry of Micro, Small and Medium Enterprises (MSME) under Udyam Registration Number: <span className="font-mono font-bold text-amber-300">{BUSINESS_DETAILS.udyamNumber}</span>. All customer bookings, technician dispatch, invoicing, and service operations are executed directly by AQUA FIX.
                   </p>
                 </div>
               </div>

@@ -17,7 +17,7 @@ export interface BrandThemeConfig {
 
 export const DEFAULT_THEME: BrandThemeConfig = {
   id: 'default',
-  name: '24x7 RO Support',
+  name: 'AQUA FIX',
   primary: '#0070e0',
   hover: '#005ec4',
   lightBg: '#EFF6FF',

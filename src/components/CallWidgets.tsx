@@ -26,8 +26,8 @@ export const CallWidgets: React.FC<CallWidgetsProps> = ({
   const brandConfig = BRAND_THEME_MAP[pathname];
   const brandName = brandConfig?.name;
   const whatsappText = brandName
-    ? `Hello 24x7 RO Support, I would like to book ${brandName} RO water purifier service/repair in Bangalore.`
-    : `Hello 24x7 RO Support, I would like to book doorstep RO water purifier repair/service in Bangalore.`;
+    ? `Hello AQUA FIX, I would like to book ${brandName} RO water purifier service/repair in Bangalore.`
+    : `Hello AQUA FIX, I would like to book doorstep RO water purifier repair/service in Bangalore.`;
   const whatsappLink = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(whatsappText)}`;
 
   return (
