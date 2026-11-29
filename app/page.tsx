@@ -359,16 +359,20 @@ export default function HomePage() {
                   Government of India MSME Registered Enterprise
                 </span>
                 <h3 className="text-2xl sm:text-3xl font-black text-white">
-                  {BUSINESS_DETAILS.tradeName}
+                  AQUA FIX — Operating Entity of 24x7 RO Support
                 </h3>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs sm:text-sm text-blue-100 max-w-2xl">
+                  <div>
+                    <span className="text-white/70">Operating Enterprise:</span>{' '}
+                    <span className="font-semibold text-white">{BUSINESS_DETAILS.tradeName}</span>
+                  </div>
                   <div>
                     <span className="text-white/70">Udyam Registration:</span>{' '}
                     <span className="font-mono font-bold text-amber-300">{BUSINESS_DETAILS.udyamNumber}</span>
                   </div>
                   <div>
-                    <span className="text-white/70">Enterprise Name:</span>{' '}
-                    <span className="font-semibold text-white">{BUSINESS_DETAILS.tradeName}</span>
+                    <span className="text-white/70">Brand &amp; Domain:</span>{' '}
+                    <span className="font-semibold text-white">{BUSINESS_DETAILS.name} ({BUSINESS_DETAILS.websiteDomain})</span>
                   </div>
                   <div>
                     <span className="text-white/70">Authority:</span>{' '}
@@ -378,10 +382,21 @@ export default function HomePage() {
                     <span className="text-white/70">Service Hub:</span>{' '}
                     <span className="font-medium text-white">Bangalore, Karnataka</span>
                   </div>
+                  <div>
+                    <span className="text-white/70">Service Type:</span>{' '}
+                    <span className="font-medium text-white">Doorstep RO Water Purifier Repair &amp; Service</span>
+                  </div>
                 </div>
-                <p className="text-xs text-blue-200/90 pt-1 max-w-2xl">
-                  {BUSINESS_DETAILS.name} ({BUSINESS_DETAILS.tradeName}) is officially registered with the Ministry of Micro, Small and Medium Enterprises (MSME) under Udyam Registration Number: <span className="font-mono font-bold text-amber-300">{BUSINESS_DETAILS.udyamNumber}</span>.
-                </p>
+
+                <div className="bg-black/25 rounded-xl p-3.5 border border-white/15 text-xs text-white/95 max-w-2xl text-left mt-3">
+                  <p className="font-bold text-amber-300 mb-1 flex items-center gap-1.5">
+                    <ShieldCheck className="w-4 h-4 text-amber-300 shrink-0" />
+                    Business Relationship &amp; Ownership Declaration:
+                  </p>
+                  <p className="leading-relaxed">
+                    <strong>24x7 RO Support</strong> (website: <span className="font-mono text-sky-200">{BUSINESS_DETAILS.websiteDomain}</span>) is the commercial brand and doorstep service platform wholly owned, operated, and managed by <strong>AQUA FIX</strong> under Government of India Udyam Registration Number: <span className="font-mono font-bold text-amber-300">{BUSINESS_DETAILS.udyamNumber}</span>. All customer bookings, technician dispatch, invoicing, and service operations are executed directly by AQUA FIX.
+                  </p>
+                </div>
               </div>
 
               <div className="shrink-0 flex flex-col sm:flex-row items-center gap-3">

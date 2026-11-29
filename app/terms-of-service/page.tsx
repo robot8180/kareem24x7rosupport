@@ -38,10 +38,10 @@ export default function TermsOfServicePage() {
             <div className="space-y-3">
               <h2 className="text-base sm:text-lg font-bold text-slate-900">Welcome to {BUSINESS_DETAILS.name}!</h2>
               <p className="text-slate-600 text-xs sm:text-sm">
-                These terms and conditions outline the rules and regulations for the use of {BUSINESS_DETAILS.name}&apos;s Website and our doorstep service platform in Bangalore, operated by {BUSINESS_DETAILS.tradeName} (MSME Udyam: {BUSINESS_DETAILS.udyamNumber}, serving Bangalore, Karnataka).
+                These terms and conditions outline the rules and regulations for the use of {BUSINESS_DETAILS.name}&apos;s website (<span className="font-mono text-sky-700 font-semibold">{BUSINESS_DETAILS.websiteDomain}</span>), which is the official commercial service brand wholly owned, managed, and operated by <strong>{BUSINESS_DETAILS.tradeName}</strong> (Government of India MSME Udyam Registration: <span className="font-mono font-bold text-slate-800">{BUSINESS_DETAILS.udyamNumber}</span>).
               </p>
               <p className="text-slate-600 text-xs sm:text-sm">
-                By accessing this website we assume you accept these terms and conditions. Do not continue to use {BUSINESS_DETAILS.name} if you do not agree to take all of the terms and conditions stated on this page.
+                By accessing this website we assume you accept these terms and conditions in full. Do not continue to use {BUSINESS_DETAILS.name} if you do not agree to take all of the terms and conditions stated on this page.
               </p>
             </div>
 

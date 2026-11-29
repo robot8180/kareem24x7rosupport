@@ -35,13 +35,20 @@ export default function DisclaimerPage() {
           </div>
 
           <div className="space-y-8 text-sm text-slate-700 leading-relaxed">
-            <div className="space-y-3">
-              <h2 className="text-base sm:text-lg font-bold text-slate-900">1. Independent Service Provider Status</h2>
-              <p className="text-slate-600 text-xs sm:text-sm">
-                {BUSINESS_DETAILS.name} (operated by {BUSINESS_DETAILS.tradeName}, MSME Udyam: {BUSINESS_DETAILS.udyamNumber}, serving Bangalore, Karnataka) is an independent multi-brand water purifier sales, repair, and doorstep service provider operating in Bangalore, Karnataka.
+            <div className="space-y-3 bg-blue-50/80 p-4 sm:p-5 rounded-2xl border border-blue-200">
+              <h2 className="text-base sm:text-lg font-bold text-slate-900">1. Business Entity Ownership &amp; Relationship Declaration</h2>
+              <p className="text-slate-700 text-xs sm:text-sm leading-relaxed">
+                <strong>24x7 RO Support</strong> (website: <span className="font-mono text-sky-800">{BUSINESS_DETAILS.websiteDomain}</span>) is the direct commercial service brand and online doorstep service platform wholly owned, managed, and operated by <strong>AQUA FIX</strong>.
               </p>
+              <div className="text-xs text-slate-600 space-y-1 font-medium bg-white/80 p-3 rounded-xl border border-blue-100">
+                <p>• <strong>Legal Operating Enterprise:</strong> {BUSINESS_DETAILS.tradeName}</p>
+                <p>• <strong>Government Registration:</strong> Ministry of Micro, Small and Medium Enterprises (MSME), Govt. of India</p>
+                <p>• <strong>Udyam Registration Number:</strong> <span className="font-mono font-bold text-sky-900">{BUSINESS_DETAILS.udyamNumber}</span></p>
+                <p>• <strong>Operating Brand / Domain:</strong> {BUSINESS_DETAILS.name} ({BUSINESS_DETAILS.websiteDomain})</p>
+                <p>• <strong>Principal Place of Business:</strong> {BUSINESS_DETAILS.address}</p>
+              </div>
               <p className="text-slate-600 text-xs sm:text-sm">
-                We are NOT an official authorized service center, franchise, or direct subsidiary of Kent RO Systems, Eureka Forbes (Aquaguard), Pureit, AO Smith India, LG Electronics, or any other trademark owner unless explicitly stated.
+                24x7 RO Support is an independent multi-brand water purifier sales, repair, and doorstep service provider in Bangalore operated by AQUA FIX. We are NOT an official authorized service center, franchise, or direct subsidiary of Kent RO Systems, Eureka Forbes (Aquaguard), Pureit, AO Smith India, LG Electronics, or any other trademark owner unless explicitly stated.
               </p>
             </div>
 

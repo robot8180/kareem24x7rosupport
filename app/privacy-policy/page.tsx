@@ -85,7 +85,7 @@ export default function PrivacyPolicyPage() {
 
             <div className="border-t border-slate-100 pt-6 mt-8 space-y-2">
               <p className="text-xs text-slate-500 font-medium">
-                Registered Entity: <strong className="text-slate-700">{BUSINESS_DETAILS.tradeName}</strong> • MSME Udyam: <span className="font-mono font-bold text-slate-800">{BUSINESS_DETAILS.udyamNumber}</span>
+                Legal Operating Entity: <strong className="text-slate-700">{BUSINESS_DETAILS.tradeName}</strong> • Brand &amp; Website: <strong className="text-slate-700">{BUSINESS_DETAILS.name} ({BUSINESS_DETAILS.websiteDomain})</strong> • MSME Udyam: <span className="font-mono font-bold text-slate-800">{BUSINESS_DETAILS.udyamNumber}</span>
               </p>
               <p className="text-xs text-slate-500 font-medium">
                 Principal Place of Business: {BUSINESS_DETAILS.address}

@@ -134,7 +134,7 @@ export const Header: React.FC<HeaderProps> = ({
               {/* Title & Subtitle */}
               <div className="flex flex-col">
                 <span className="font-extrabold text-xl sm:text-2xl tracking-tight text-slate-900 group-hover:text-slate-700 transition-colors leading-tight">
-                  {BUSINESS_DETAILS.name}
+                  AQUA FIX
                 </span>
                 <span className="text-[10px] sm:text-[11px] font-bold text-slate-500 tracking-wider uppercase">
                   DOORSTEP RO WATER PURIFIER REPAIR
@@ -228,7 +228,7 @@ export const Header: React.FC<HeaderProps> = ({
                 href={`tel:${BUSINESS_DETAILS.phone}`}
                 style={{ backgroundColor: brandTheme.primary }}
                 className="w-10 h-10 sm:w-11 sm:h-11 rounded-full text-white flex items-center justify-center shadow-md active:scale-95 transition-all group hover:brightness-95"
-                aria-label={`Call ${BUSINESS_DETAILS.name}`}
+                aria-label="Call AQUA FIX"
               >
                 <Phone className="w-5 h-5 fill-white text-white group-hover:scale-110 transition-transform" />
               </a>

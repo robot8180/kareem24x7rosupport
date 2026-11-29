@@ -32,7 +32,7 @@ export const Footer: React.FC = () => {
               </div>
               <div className="flex flex-col">
                 <span className="font-extrabold text-xl text-white tracking-tight leading-tight">
-                  {BUSINESS_DETAILS.name}
+                  AQUA FIX
                 </span>
                 <span className="text-[10px] font-bold text-sky-300 tracking-wider uppercase">
                   Doorstep RO Water Purifier Repair
@@ -166,7 +166,7 @@ export const Footer: React.FC = () => {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col sm:flex-row items-center justify-center gap-1.5 sm:gap-3 text-[12px] sm:text-[13px] text-slate-300 text-center leading-normal">
             <span>
-              © 2026 {BUSINESS_DETAILS.name}. All rights reserved.
+              © 2026 AQUA FIX. All rights reserved.
             </span>
             <span className="hidden sm:inline text-slate-500">|</span>
             <span className="block sm:inline">

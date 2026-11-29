@@ -350,8 +350,8 @@ export default async function BrandPage({ params }: PageProps) {
                   <div className="bg-white p-3.5 rounded-xl border border-slate-200/80 flex items-center gap-2.5">
                     <Award className="w-5 h-5 text-amber-500 shrink-0" />
                     <div>
-                      <p className="text-xs font-bold text-slate-900">Govt MSME Certified</p>
-                      <p className="text-[11px] text-slate-500 font-mono font-medium">{BUSINESS_DETAILS.udyamNumber}</p>
+                      <p className="text-xs font-bold text-slate-900">Operated by AQUA FIX</p>
+                      <p className="text-[11px] text-slate-500 font-mono font-medium">MSME: {BUSINESS_DETAILS.udyamNumber}</p>
                     </div>
                   </div>
 
@@ -619,16 +619,20 @@ export default async function BrandPage({ params }: PageProps) {
                   Government of India MSME Registered Enterprise
                 </span>
                 <h3 className="text-2xl sm:text-3xl font-black text-white">
-                  {BUSINESS_DETAILS.tradeName}
+                  AQUA FIX — Operating Entity of 24x7 RO Support
                 </h3>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs sm:text-sm text-white/90 max-w-2xl">
+                  <div>
+                    <span className="text-white/70">Operating Enterprise:</span>{' '}
+                    <span className="font-semibold text-white">{BUSINESS_DETAILS.tradeName}</span>
+                  </div>
                   <div>
                     <span className="text-white/70">Udyam Registration:</span>{' '}
                     <span className="font-mono font-bold text-amber-300">{BUSINESS_DETAILS.udyamNumber}</span>
                   </div>
                   <div>
-                    <span className="text-white/70">Enterprise:</span>{' '}
-                    <span className="font-semibold text-white">{BUSINESS_DETAILS.tradeName}</span>
+                    <span className="text-white/70">Brand &amp; Domain:</span>{' '}
+                    <span className="font-semibold text-white">{BUSINESS_DETAILS.name} ({BUSINESS_DETAILS.websiteDomain})</span>
                   </div>
                   <div>
                     <span className="text-white/70">Authority:</span>{' '}
@@ -638,10 +642,21 @@ export default async function BrandPage({ params }: PageProps) {
                     <span className="text-white/70">Service Area:</span>{' '}
                     <span className="font-medium text-white">Bangalore, Karnataka</span>
                   </div>
+                  <div>
+                    <span className="text-white/70">Service Type:</span>{' '}
+                    <span className="font-medium text-white">Doorstep RO Water Purifier Repair &amp; Service</span>
+                  </div>
                 </div>
-                <p className="text-xs text-white/80 pt-1 max-w-2xl">
-                  {BUSINESS_DETAILS.name} ({BUSINESS_DETAILS.tradeName}) is officially registered with the Ministry of Micro, Small and Medium Enterprises (MSME) under Udyam Registration Number: <span className="font-mono font-bold text-amber-300">{BUSINESS_DETAILS.udyamNumber}</span>.
-                </p>
+
+                <div className="bg-black/25 rounded-xl p-3.5 border border-white/15 text-xs text-white/95 max-w-2xl text-left mt-3">
+                  <p className="font-bold text-amber-300 mb-1 flex items-center gap-1.5">
+                    <ShieldCheck className="w-4 h-4 text-amber-300 shrink-0" />
+                    Business Relationship &amp; Ownership Declaration:
+                  </p>
+                  <p className="leading-relaxed">
+                    <strong>24x7 RO Support</strong> (website: <span className="font-mono text-sky-200">{BUSINESS_DETAILS.websiteDomain}</span>) is the commercial brand and doorstep service platform wholly owned, operated, and managed by <strong>AQUA FIX</strong> under Government of India Udyam Registration Number: <span className="font-mono font-bold text-amber-300">{BUSINESS_DETAILS.udyamNumber}</span>. All customer bookings, technician dispatch, invoicing, and service operations are executed directly by AQUA FIX.
+                  </p>
+                </div>
               </div>
 
               <div className="shrink-0 flex flex-col sm:flex-row items-center gap-3">
